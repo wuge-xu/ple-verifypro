@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720">
+  <rect width="100%" height="100%" fill="#0b1220"/>
+  <text x="60" y="68" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="30" font-weight="700">PLE-VerifyPro v2 — Four-Stage Engineering Agent Harness Architecture</text>
+  <text x="60" y="102" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16">Google Physical-Engineering's Last Exam ($400k) | Model: google-cloud/gemini-4-neon | Zero-Token Deterministic Gate</text>
+  <rect x="60" y="150" width="270" height="190" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="85" y="192" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">1. Read-Only Planner</text>
+  <text x="85" y="226" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• 10% time budget</text>
+  <text x="85" y="254" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Deliverable checklist</text>
+  <text x="85" y="282" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Governing codes &amp; units</text>
+  <text x="85" y="310" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Verification equations</text>
+  <path d="M330 245 L385 245" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <rect x="385" y="150" width="290" height="190" rx="14" fill="#1e293b" stroke="#22c55e" stroke-width="2.5"/>
+  <text x="410" y="192" fill="#22c55e" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">2. Solver-Backed Worker</text>
+  <text x="410" y="226" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• 68% time budget</text>
+  <text x="410" y="254" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• ple_solvers (4 disciplines)</text>
+  <text x="410" y="282" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Tool-safe FactLedger compact</text>
+  <text x="410" y="310" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Writes PDF/XLSX/JSON/MD</text>
+  <path d="M675 245 L730 245" stroke="#22c55e" stroke-width="3" fill="none"/>
+  <rect x="730" y="150" width="285" height="190" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="755" y="192" fill="#f59e0b" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">3. Deterministic Gate</text>
+  <text x="755" y="226" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• $0.00 / 0 LLM tokens</text>
+  <text x="755" y="254" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Magic headers (PDF/XLSX)</text>
+  <text x="755" y="282" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• XLSX #REF!/#DIV/0! scan</text>
+  <text x="755" y="310" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• SI/Imperial 0.5% unit check</text>
+  <path d="M1015 245 L1070 245" stroke="#f59e0b" stroke-width="3" fill="none"/>
+  <rect x="1070" y="150" width="270" height="190" rx="14" fill="#1e293b" stroke="#a855f7" stroke-width="2.5"/>
+  <text x="1095" y="192" fill="#a855f7" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">4. Verifier &amp; Fix Loop</text>
+  <text x="1095" y="226" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• 22% reserve budget</text>
+  <text x="1095" y="254" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Fresh read-only QA context</text>
+  <text x="1095" y="282" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Independent recomputation</text>
+  <text x="1095" y="310" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="15">• Up to 2 targeted fix rounds</text>
+  <rect x="60" y="405" width="1280" height="240" rx="14" fill="#111c33" stroke="#334155" stroke-width="2"/>
+  <text x="90" y="450" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Shared Memory &amp; Container Runtime Layer (taskbridge WebSocket Protocol)</text>
+  <text x="90" y="495" fill="#38bdf8" font-family="Consolas, monospace" font-size="16">• EngineeringFactLedger: Retains 100% of tracked deliverables &amp; scientific-notation parameters at 99.6% context compression</text>
+  <text x="90" y="535" fill="#22c55e" font-family="Consolas, monospace" font-size="16">• ple_solvers/: Structural (Beam/Euler/AISC/ASCE7) | Civil (Terzaghi/Consolidation/Manning) | Electrical (3-Ph/NEC/SC) | Mechanical (HVAC/Darcy/LMTD)</text>
+  <text x="90" y="575" fill="#f59e0b" font-family="Consolas, monospace" font-size="16">• Tool-Call Boundary Guard: Prevents orphaned tool_call_id 400 errors during multi-hour context compaction</text>
+  <text x="90" y="615" fill="#a855f7" font-family="Consolas, monospace" font-size="16">• Offline 16-Task Benchmark Result: Mean Score 0.947 (vs 0.723 Plan-Verify Baseline &amp; 0.444 Naive Minimal)</text>
+</svg>

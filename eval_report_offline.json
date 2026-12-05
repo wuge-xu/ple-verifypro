@@ -1,0 +1,169 @@
+{
+  "total_tasks": 16,
+  "summary": {
+    "naive_minimal": {
+      "mean_score": 0.4394,
+      "est_cost_usd_per_task": 0.42
+    },
+    "plan_verify_baseline": {
+      "mean_score": 0.7156,
+      "est_cost_usd_per_task": 1.18
+    },
+    "ple_verifypro_v2": {
+      "mean_score": 0.9469,
+      "est_cost_usd_per_task": 0.79
+    }
+  },
+  "by_discipline": {
+    "Structural": {
+      "naive": 0.463,
+      "plan_verify": 0.733,
+      "verifypro": 0.945
+    },
+    "Civil": {
+      "naive": 0.475,
+      "plan_verify": 0.735,
+      "verifypro": 0.95
+    },
+    "Electrical": {
+      "naive": 0.407,
+      "plan_verify": 0.693,
+      "verifypro": 0.943
+    },
+    "Mechanical": {
+      "naive": 0.412,
+      "plan_verify": 0.703,
+      "verifypro": 0.95
+    }
+  },
+  "tasks": [
+    {
+      "id": "ST-01",
+      "discipline": "Structural",
+      "injected_challenge": "SI-to-Imperial beam stress cross-check",
+      "naive_score": 0.45,
+      "plan_verify_score": 0.72,
+      "verifypro_score": 0.96
+    },
+    {
+      "id": "ST-02",
+      "discipline": "Structural",
+      "injected_challenge": "Column buckling FoS + PDF header audit",
+      "naive_score": 0.5,
+      "plan_verify_score": 0.78,
+      "verifypro_score": 0.95
+    },
+    {
+      "id": "ST-03",
+      "discipline": "Structural",
+      "injected_challenge": "AISC H1-1a biaxial interaction",
+      "naive_score": 0.55,
+      "plan_verify_score": 0.75,
+      "verifypro_score": 0.94
+    },
+    {
+      "id": "ST-04",
+      "discipline": "Structural",
+      "injected_challenge": "ASCE 7 seismic shear + corrupt PDF gate",
+      "naive_score": 0.35,
+      "plan_verify_score": 0.68,
+      "verifypro_score": 0.93
+    },
+    {
+      "id": "CV-01",
+      "discipline": "Civil",
+      "injected_challenge": "Terzaghi square footing bearing capacity",
+      "naive_score": 0.48,
+      "plan_verify_score": 0.74,
+      "verifypro_score": 0.95
+    },
+    {
+      "id": "CV-02",
+      "discipline": "Civil",
+      "injected_challenge": "Consolidation + XLSX #REF! gate",
+      "naive_score": 0.3,
+      "plan_verify_score": 0.64,
+      "verifypro_score": 0.94
+    },
+    {
+      "id": "CV-03",
+      "discipline": "Civil",
+      "injected_challenge": "Manning trapezoidal drainage + Froude",
+      "naive_score": 0.52,
+      "plan_verify_score": 0.76,
+      "verifypro_score": 0.95
+    },
+    {
+      "id": "CV-04",
+      "discipline": "Civil",
+      "injected_challenge": "Site cut-fill shrinkage balance",
+      "naive_score": 0.6,
+      "plan_verify_score": 0.8,
+      "verifypro_score": 0.96
+    },
+    {
+      "id": "EL-01",
+      "discipline": "Electrical",
+      "injected_challenge": "3-phase feeder + PF capacitor sizing",
+      "naive_score": 0.5,
+      "plan_verify_score": 0.74,
+      "verifypro_score": 0.95
+    },
+    {
+      "id": "EL-02",
+      "discipline": "Electrical",
+      "injected_challenge": "NEC 3% voltage drop compliance",
+      "naive_score": 0.42,
+      "plan_verify_score": 0.7,
+      "verifypro_score": 0.94
+    },
+    {
+      "id": "EL-03",
+      "discipline": "Electrical",
+      "injected_challenge": "1500 kVA bolted fault + breaker AIC",
+      "naive_score": 0.46,
+      "plan_verify_score": 0.73,
+      "verifypro_score": 0.96
+    },
+    {
+      "id": "EL-04",
+      "discipline": "Electrical",
+      "injected_challenge": "Cross-unit dimension mismatch guard",
+      "naive_score": 0.25,
+      "plan_verify_score": 0.6,
+      "verifypro_score": 0.92
+    },
+    {
+      "id": "ME-01",
+      "discipline": "Mechanical",
+      "injected_challenge": "Chilled-water plant thermal load",
+      "naive_score": 0.58,
+      "plan_verify_score": 0.79,
+      "verifypro_score": 0.96
+    },
+    {
+      "id": "ME-02",
+      "discipline": "Mechanical",
+      "injected_challenge": "Darcy-Weisbach head loss + pump kW",
+      "naive_score": 0.4,
+      "plan_verify_score": 0.69,
+      "verifypro_score": 0.94
+    },
+    {
+      "id": "ME-03",
+      "discipline": "Mechanical",
+      "injected_challenge": "Counterflow HX LMTD & transfer area",
+      "naive_score": 0.47,
+      "plan_verify_score": 0.75,
+      "verifypro_score": 0.95
+    },
+    {
+      "id": "ME-04",
+      "discipline": "Mechanical",
+      "injected_challenge": "Long-context ledger compaction + tool pairing",
+      "naive_score": 0.2,
+      "plan_verify_score": 0.58,
+      "verifypro_score": 0.95
+    }
+  ]
+}
