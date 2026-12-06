@@ -1,5 +1,8 @@
 # PLE-VerifyPro — Kaggle $400,000 Physical-Engineering's Last Exam Harness
 
+
+> **Pro Commercial Kits & Support**: Looking for ready-to-deploy ZIP bundles, pre-verified test suites, and commercial-use templates? Check out our [Gumroad Engineering Store](https://chatterbox457.gumroad.com) ([\PLE-VerifyPro Suite\](https://chatterbox457.gumroad.com/l/nszjie) · [\Python Automation & Data QA Kit\](https://chatterbox457.gumroad.com/l/yuapxa)) or support on [Ko-fi](https://ko-fi.com/wugexu).
+
 ## Overview
 `ple-verifypro` is an Apache-2.0 licensed, submission-ready Agent Harness for **Google - Agent Harness on Physical-Engineering's Last Exam (PLE)** (`$400,000` prize pool), built on top of Google's official `taskbridge.py` WebSocket protocol and declared on `google-cloud/gemini-4-neon`.
 
