@@ -1,3 +1,6 @@
+> **Try Live Browser Engineering Calculator (Beam / 3-Phase / Reynolds — Zero Install):** https://wuge-xu.github.io/beam-calc.html
+> **Commercial PLE-VerifyPro 4-Discipline Python Suite ($29):** https://chatterbox457.gumroad.com/l/nszjie
+
 # PLE-VerifyPro — Kaggle $400,000 Physical-Engineering's Last Exam Harness
 
 
