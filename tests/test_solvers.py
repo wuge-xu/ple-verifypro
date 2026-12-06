@@ -152,3 +152,16 @@ def test_heat_exchanger_lmtd_counterflow_and_equal_dt():
 def test_heat_exchanger_temp_cross_raises():
     with pytest.raises(ValueError):
         heat_exchanger_lmtd(t_hot_in_c=60.0, t_hot_out_c=40.0, t_cold_in_c=45.0, t_cold_out_c=55.0)
+
+
+def test_ple_solvers_cli_dispatch(capsys):
+    import json
+    from ple_solvers.__main__ import main
+
+    rc = main(["simply_supported_beam", '{"span_m": 6.0, "udl_kn_m": 10.0}'])
+    assert rc == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["m_max_kn_m"] == pytest.approx(45.0)
+
+    rc_bad = main(["nonexistent_solver", "{}"])
+    assert rc_bad == 2
